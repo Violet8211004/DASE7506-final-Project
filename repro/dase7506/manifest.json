@@ -1,0 +1,31 @@
+{
+  "implementation_commit": "57349136e4a7e6666706c1d7acdd178c48e167a7",
+  "expected_selected_tests": 288,
+  "test_modules": [
+    "tests/test_steering_memory.py",
+    "tests/test_steering_http.py",
+    "tests/test_context_memory.py",
+    "tests/test_scoring_v2.py",
+    "tests/test_runtime.py",
+    "tests/test_store.py",
+    "tests/test_flow.py",
+    "tests/test_tools.py",
+    "tests/test_approvals.py",
+    "tests/test_contracts.py",
+    "tests/test_tracing.py",
+    "tests/test_live_events.py",
+    "tests/test_dashboard.py",
+    "tests/test_workbench_http.py",
+    "tests/test_chat_stream.py",
+    "tests/test_web_stream.py"
+  ],
+  "source_database_sha256": {
+    "state.sqlite": "bf73fb97edec1273a778a8cde7701bdd8fb49553863bdb6929ad5b461db02e30",
+    "state-run2.sqlite": "f52d881bf0ed3645828e259c04302625e3cb420f9a7bca912ae9516e70c5f655",
+    "state-run3.sqlite": "892f6ff4758654da0fbb4cefd48cefbb2f5629acdcb6e94d00b8ba0d394f682c"
+  },
+  "fixture_sha256": {
+    "grading_archive.json": "038f3d73bd1a7b9ff654d5077359923c0df692343298986b71db4165a91fe18c",
+    "reference_samples.json": "15d6f4bbffccfa2d75dcaffbdcc52ce147d825f363314163ec72a6c16ce3d579"
+  }
+}
