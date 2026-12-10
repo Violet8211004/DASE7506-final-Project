@@ -1,0 +1,2 @@
+Implementation source revision: 57349136e4a7e6666706c1d7acdd178c48e167a7
+Additional coursework reproduction package and README entry points are included.
